@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387716189336",
+    "project_id": "digi-mom",
+    "storage_bucket": "digi-mom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387716189336:android:c2365b484fd3fd6dfe54ed",
+        "android_client_info": {
+          "package_name": "com.example.digi_mom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4fdHZIABl6fyz_DXSTOJPjKDIt08mPkQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
